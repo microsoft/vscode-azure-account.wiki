@@ -38,6 +38,20 @@ If you still aren't able to list subscriptions after following these steps, plea
 
 ## Unable to sign in while using a proxy
 
+### Add `login.microsoft.com` to the `NO_PROXY` environment variable
+
+Adding `login.microsoft.com` to your `NO_PROXY` environment variable will let requests to `login.microsoft.com` bypass the proxy. ([original suggestion](https://github.com/microsoft/vscode-azure-account/issues/676#issuecomment-1338281972))
+
+Using PowerShell
+
+```pwsh
+# Append to existing NO_PROXY environment variable
+$Env:NO_PROXY += ',login.microsoft.com'
+
+# Set the NO_PROXY environment variable for the first time
+$Env:Foo = 'login.microsoft.com'
+```
+
 ### Try an alternative sign in method
 
 If the standard sign in method isn't working, try running the `Azure: Sign In with Device Code` command which is accessible via the [command palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).
