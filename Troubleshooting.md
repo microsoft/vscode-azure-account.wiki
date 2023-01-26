@@ -49,8 +49,10 @@ Using PowerShell
 $Env:NO_PROXY += ',login.microsoft.com'
 
 # Set the NO_PROXY environment variable for the first time
-$Env:Foo = 'login.microsoft.com'
+$Env:Foo = 'login.microsoftonline.com'
 ```
+
+Make sure to close and re-open all VS Code windows after adding the environment variable. 
 
 ### Try an alternative sign in method
 
