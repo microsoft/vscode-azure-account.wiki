@@ -13,4 +13,8 @@ Sharing trace logs can help us investigate issues. Please enable trace logs and 
 
 or navigate to the "Azure Account" output channel
 
+### Sharing logs
+
+If the logs are long, please save them as a `.txt` or `.log` file and attach the file to the GitHub issue description.
+
 > Note: Be sure to remove any PII before sharing logs.
