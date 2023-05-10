@@ -74,6 +74,12 @@ $Env:Foo = 'login.microsoftonline.com'
 
 Make sure to close and re-open all VS Code windows after adding the environment variable. 
 
+### Network Proxy Test
+
+Install the Network Proxy Test extension to diagnose network proxy and certificate issues.
+
+https://marketplace.visualstudio.com/items?itemName=chrmarti.network-proxy-test
+
 ### Try an alternative sign in method
 
 If the standard sign in method isn't working, try running the `Azure: Sign In with Device Code` command which is accessible via the [command palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette).
